@@ -1,0 +1,32 @@
+
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+alias egrep='grep -E --color=auto'
+alias fgrep='grep -F --color=auto'
+
+alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+
+alias gs='git status'
+alias ga='git add'
+alias gc='git commit'
+alias gp='git push'
+alias gd='git diff'
+
+alias tree='tree --dirsfirst -F'
+alias mkdir='mkdir -pv'
+alias cp='cp -iv'
+alias mv='mv -iv'
+alias rm='rm -I --preserve-root'
+
+alias vim='nvim'
+alias untar='tar -zxvf'
+alias py='python3'
+alias youtube-dl='yt-dlp'
+alias music-dl='yt-dlp -x -f bestaudio[ext=m4a] --add-metadata --embed-thumbnail' # Install atomicparsley
+
+alias pacman-clean-cache='paccache -r' # Install pacman-contrib
+alias pacman-orphans='sudo pacman -Qtdq'
+alias pacman-remove-orphans='sudo pacman -Rns $(pacman -Qtdq)'
+alias pacman-mirror-update='sudo reflector --country Germany --latest 10 --protocol https --sort rate --save /etc/pacman.d/mirrorlist'

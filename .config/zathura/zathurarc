@@ -1,0 +1,8 @@
+set selection-clipboard clipboard
+set font Hack
+
+set inputbar-bg			"#1d1f21"
+set statusbar-bg		"#1d1f21"
+set default-bg			"#969896"
+set highlight-color		"#81a2be"
+
