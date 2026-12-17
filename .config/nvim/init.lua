@@ -177,7 +177,7 @@ vim.keymap.set("n", "<C-n>", "<cmd>NvimTreeToggle<cr>", { desc = "Toggle NvimTre
 vim.api.nvim_create_autocmd('TextYankPost', {
   desc = 'Highlight when yanking (copying) text',
   callback = function()
-    vim.hl.on_yank()
+    vim.hl.hl_op()
   end,
 })
 
@@ -289,7 +289,7 @@ local function FloatingTerminal()
 		row = row,
 		col = col,
 		style = "minimal",
-		border = "rounded",
+		border = "single",
 	})
 
 	vim.wo[terminal_state.win].winblend = 0
@@ -356,15 +356,15 @@ vim.pack.add({
   'https://github.com/nvim-tree/nvim-web-devicons',
   -- A neovim statusline plugin
   'https://github.com/nvim-lualine/lualine.nvim',
-  -- Color scheme inspired by Visual Studio Code
-  'https://github.com/Mofiqul/vscode.nvim',
+  -- Lua port of the most famous vim colorscheme
+  'https://github.com/ellisonleao/gruvbox.nvim',
   {
     src = "https://github.com/obsidian-nvim/obsidian.nvim",
     version = vim.version.range "*", -- use latest release, remove to use latest commit
   },
 })
 
-vim.cmd("colorscheme vscode")
+vim.cmd("colorscheme gruvbox")
 
 require('fzf-lua').setup { fzf_colors = true }
 require('mini.completion').setup {}
@@ -384,7 +384,7 @@ require("nvim-tree").setup {
 require('lualine').setup{
   options = {
     icons_enabled = true,
-    theme = 'vscode',
+    theme = 'gruvbox',
     component_separators = { left = '', right = ''},
     section_separators = { left = '', right = ''},
     disabled_filetypes = {
